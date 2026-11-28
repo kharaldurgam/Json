@@ -1,5 +1,5 @@
 // Store your OpenWeatherMap API key.
-const apiKey = "apikey";
+const apiKey = "YOUR_API_KEY";
 
 // Find the HTML element where we display the weather data.
 const weatherdata = document.querySelector("#weatherdata");
